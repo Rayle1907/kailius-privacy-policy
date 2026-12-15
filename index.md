@@ -5,7 +5,7 @@ title: Kailius Privacy Policy
 
 # Kailius Privacy Policy
 
-Effective date: 20 October 2026
+Effective date: 15 October 2026
 
 ### Who is responsible
 
@@ -32,3 +32,5 @@ Analytics data is processed through Unity Analytics and used for the study. Rese
 You may contact **teog@itu.dk** to request access, correction, or deletion of your personal data, or to exercise other applicable data protection rights. You may also complain to the [Danish Data Protection Agency](https://www.datatilsynet.dk/english).
 
 Changes to this policy will be published on this page with an updated effective date.
+
+Repository can be viewed here: https://github.com/Rayle1907/Kailius_Remodel_WIP/tree/main
